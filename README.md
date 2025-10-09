@@ -7,7 +7,7 @@
 <h3>Main Skills:</h3>
 
 <img src="https://skillicons.dev/icons?i=ts,js,tailwind,react,html,css,nodejs,apple,swift,,vscode,postman,npm,figma,notion,&perline=5" alt="My Skills">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&layout=compact)" alt="Top Languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&layout=compact" alt="Top Languages">
 
 </div>
 
