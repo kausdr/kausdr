@@ -6,4 +6,4 @@
 
 [![My Skills](https://skillicons.dev/icons?i=ts,js,tailwind,react,html,css,nodejs,apple,swift,,vscode,postman,npm,figma,notion,&perline=5)](https://skillicons.dev)
 
-![Kau's GitHub stats](https://github-readme-stats.vercel.app/api?username=kausdr&hide=contribs,prs)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&size_weight=0.5&count_weight=0.5)
