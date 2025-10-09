@@ -5,14 +5,6 @@
 <h3>Main Skills:</h3>
 
 <div align="center">
-  <table style="border: none;">
-    <tr>
-      <td style="border: none;">
-          <img src="https://skillicons.dev/icons?i=ts,js,tailwind,react,html,css,nodejs,apple,swift,,vscode,postman,npm,figma,notion,&perline=5" alt="My Skills">
-      </td>
-      <td style="border: none;">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&size_weight=0.5&count_weight=0.5" alt="Top Languages">
-      </td>
-    </tr>
-  </table>
+  <img src="https://skillicons.dev/icons?i=ts,js,tailwind,react,html,css,nodejs,apple,swift,,vscode,postman,npm,figma,notion,&perline=5" alt="My Skills">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&size_weight=0.5&count_weight=0.5" alt="Top Languages">
 </div>
