@@ -4,6 +4,7 @@
 
 <h3>Main Skills:</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,tailwind,react,html,css,nodejs,apple,swift,,vscode,postman,npm,figma,notion,&perline=5)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,tailwind,react,html,css,nodejs,apple,swift,,vscode,postman,npm,figma,notion,&perline=5)](https://skillicons.dev) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&size_weight=0.5&count_weight=0.5)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&size_weight=0.5&count_weight=0.5)
+
+
