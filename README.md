@@ -8,9 +8,7 @@
   <table style="border: none;">
     <tr>
       <td style="border: none;">
-        <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=ts,js,tailwind,react,html,css,nodejs,apple,swift,,vscode,postman,npm,figma,notion,&perline=5" alt="My Skills">
-        </a>
       </td>
       <td style="border: none;">
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&size_weight=0.5&count_weight=0.5" alt="Top Languages">
