@@ -87,4 +87,4 @@ Always focused on **usability, accessibility (A11y) & performance.**
 
 ## 📈 &nbsp;Contribution Graph
 
-[![GitHub activity](https://gitchart.arewa.live/api/chart?username=kausdr&range=all)](https://github.com/arewageek/github-contribution-chart)
+[![GitHub activity](https://gitchart.arewa.live/api/chart?username=kausdr&range=all&color=2b7fff)](https://github.com/arewageek/github-contribution-chart)
