@@ -85,6 +85,4 @@ Always focused on **usability, accessibility (A11y) & performance.**
 > 🎓 **B.Sc. Information Systems** — PUCPR &nbsp;·&nbsp; `2023 – 2027`
 > 🍎 **Apple Developer Academy** (Extension) — PUCPR &nbsp;·&nbsp; `2023 – Dec 2024`
 
-## 📈 &nbsp;Contribution Graph
-
 [![GitHub activity](https://gitchart.arewa.live/api/chart?username=kausdr&range=all&color=2b7fff)](https://github.com/arewageek/github-contribution-chart)
