@@ -32,7 +32,9 @@ Always focused on **usability, accessibility (A11y) & performance.**
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,angular,html,css,tailwind,swift,apple,nodejs,nestjs,firebase,git,github,figma,vscode,xcode,postman,npm,notion&perline=20" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,angular,html,css,tailwind,swift,apple,nodejs,nestjs,firebase,git,github,figma,vscode,postman,npm,notion&perline=20" alt="Tech Stack" />
+
+<br/>
 
 ### 📂 &nbsp;Featured Projects
 
