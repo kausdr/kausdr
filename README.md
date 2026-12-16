@@ -30,7 +30,7 @@ Always focused on **usability, accessibility (A11y) & performance.**
 
 <img src="assets/line-divider.png" width="100%" alt="" />
 
-### 🛠️ &nbsp;Tech Stack
+<br/>
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,angular,html,css,tailwind,swift,apple,nodejs,nestjs,firebase,git,github,figma,vscode,xcode,postman,npm,notion&perline=20" alt="Tech Stack" />
 
