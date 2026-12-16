@@ -2,7 +2,7 @@
 <img src="assets/gh-header.png" width="100%" alt="Kauane — Front-end & Mobile Developer" />
 
 <p align="center">
-  <img src="assets/terminal-line.png" width="640" alt="~ % There's no place like 127.0.0.1" />
+  <img src="assets/terminal.png" width="640" alt="~ % There's no place like 127.0.0.1" />
 </p>
 
 <!-- ===================== CONTACT BUTTONS ===================== -->
