@@ -7,7 +7,7 @@
 
 <!-- ===================== CONTACT BUTTONS ===================== -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/kauanesantana/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/kauanesantana/" target='blank' ><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32" /></a>&nbsp;
   <a href="mailto:kauanedevcontato@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="32" /></a>&nbsp;
   <a href="https://github.com/kausdr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="32" /></a>&nbsp;
 </p>
