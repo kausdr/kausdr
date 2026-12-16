@@ -39,12 +39,12 @@ Always focused on **usability, accessibility (A11y) & performance.**
 ### 📂 &nbsp;Featured Projects
 
 <p align="center">
-  <a href="#"><img src="assets/proj-dumbmachine.png" width="49%" alt="Dumb Machine" /></a>
-  <a href="#"><img src="assets/proj-trajetto.png" width="49%" alt="Trajetto" /></a>
+  <a href="https://github.com/kausdr/DumbMachine"><img src="assets/proj-dumbmachine.png" width="49%" alt="Dumb Machine" /></a>
+  <a href="https://github.com/TrajettoBSI/Trajetto"><img src="assets/proj-trajetto.png" width="49%" alt="Trajetto" /></a>
 </p>
 <p align="center">
-  <a href="#"><img src="assets/proj-countdown.png" width="49%" alt="Countdown" /></a>
-  <a href="#"><img src="assets/proj-verbovitrine.png" width="49%" alt="Verbo Vitrine" /></a>
+  <a href="https://github.com/kausdr/Countdown"><img src="assets/proj-countdown.png" width="49%" alt="Countdown" /></a>
+  <a href="https://github.com/kausdr/VerboVitrine"><img src="assets/proj-verbovitrine.png" width="49%" alt="Verbo Vitrine" /></a>
 </p>
 
 ### 🎓 &nbsp;Education
