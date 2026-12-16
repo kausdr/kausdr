@@ -1,15 +1,8 @@
 <!-- ===================== BANNER ===================== -->
 <img src="assets/gh-header.png" width="100%" alt="Kauane — Front-end & Mobile Developer" />
 
-```bash
-~ % There's no place like 127.0.0.1
-```
-
-<!-- ===================== INFO TAGS ===================== -->
 <p align="center">
-  <img src="https://img.shields.io/badge/🍎_Apple_Developer_Academy-Alumni-FA7343?style=flat-square&labelColor=1b1030" />
-  &nbsp;<img src="https://img.shields.io/badge/🏆_WWDC_Swift_Student_Challenge-Winner_'23_&_'24-22D3EE?style=flat-square&labelColor=1b1030" />
-  &nbsp;<img src="https://img.shields.io/badge/B.Sc._Information_Systems-PUCPR-C4B5FD?style=flat-square&labelColor=1b1030" />
+  <img src="assets/terminal-line.png" width="640" alt="~ % There's no place like 127.0.0.1" />
 </p>
 
 <!-- ===================== CONTACT BUTTONS ===================== -->
@@ -22,11 +15,9 @@
 
 <br/>
 
-## ❖ &nbsp;Who Am I
+###  &nbsp;Who Am I &nbsp; <img src="https://img.shields.io/badge/🍎_Apple_Developer_Academy-Alumni-FA7343?style=flat-square&labelColor=1b1030" /> <img src="https://img.shields.io/badge/🏆_WWDC_Swift_Student_Challenge-Winner_'23_&_'24-22D3EE?style=flat-square&labelColor=1b1030" /> <img src="https://img.shields.io/badge/B.Sc._Information_Systems-PUCPR-C4B5FD?style=flat-square&labelColor=1b1030" />
 
-<table>
-<tr>
-<td valign="middle" width="56%">
+<img align="right" width="430" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&layout=donut&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a&langs_count=8" alt="Most Used Languages" />
 
 **Software developer** based in Brazil — I build for the **web** (React.js, TypeScript) and **mobile** (SwiftUI, React Native).
 
@@ -36,55 +27,29 @@ I thrive in **multidisciplinary teams**, communicate clearly in **Portuguese & a
 
 Always focused on **usability, accessibility (A11y) & performance.**
 
-</td>
-<td valign="middle" width="44%">
+<br clear="right"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&title_color=22D3EE" alt="Most Used Languages" width="100%" />
+<br/>
 
-</td>
-</tr>
-</table>
+<img src="assets/line-divider.png" width="100%" alt="" />
 
----
+### 🛠️ &nbsp;Tech Stack
 
-## 🛠️ &nbsp;Tech Stack
+<img src="https://skillicons.dev/icons?i=ts,js,react,angular,html,css,tailwind,swift,apple,nodejs,nestjs,firebase,git,github,figma,vscode,xcode,postman,npm,notion&perline=20" alt="Tech Stack" />
 
-**Languages & Front-end**
+### 📂 &nbsp;Featured Projects
 
-![skills](https://skillicons.dev/icons?i=ts,js,react,angular,html,css,tailwind)
+<p align="center">
+  <a href="#"><img src="assets/proj-dumbmachine.png" width="49%" alt="Dumb Machine" /></a>
+  <a href="#"><img src="assets/proj-trajetto.png" width="49%" alt="Trajetto" /></a>
+</p>
+<p align="center">
+  <a href="#"><img src="assets/proj-countdown.png" width="49%" alt="Countdown" /></a>
+  <a href="#"><img src="assets/proj-verbovitrine.png" width="49%" alt="Verbo Vitrine" /></a>
+</p>
 
-**Mobile**
-
-![mobile](https://skillicons.dev/icons?i=swift,apple)
-&nbsp;![RN](https://img.shields.io/badge/-React_Native-20232A?style=for-the-badge&logo=react) ![Expo](https://img.shields.io/badge/-Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![CoreML](https://img.shields.io/badge/-Core_ML-000000?style=for-the-badge&logo=apple&logoColor=white)
-
-**Back-end & Integrations**
-
-![back](https://skillicons.dev/icons?i=nodejs,nestjs,firebase)
-&nbsp;![REST](https://img.shields.io/badge/-REST_APIs-005571?style=for-the-badge) ![Axios](https://img.shields.io/badge/-Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
-
-**Tools & Workflow**
-
-![tools](https://skillicons.dev/icons?i=git,github,figma,vscode,xcode,postman,npm,notion)
-
-## 📂 &nbsp;Featured Projects
-
-<table>
-<tr>
-<td width="50%"><a href="#"><img src="assets/proj-dumbmachine.png" alt="Dumb Machine" /></a></td>
-<td width="50%"><a href="#"><img src="assets/proj-trajetto.png" alt="Trajetto" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="#"><img src="assets/proj-countdown.png" alt="Countdown" /></a></td>
-<td width="50%"><a href="#"><img src="assets/proj-verbovitrine.png" alt="Verbo Vitrine" /></a></td>
-</tr>
-</table>
-
-## 🎓 &nbsp;Education
+### 🎓 &nbsp;Education
 
 > 🎓 **B.Sc. Information Systems** — PUCPR &nbsp;·&nbsp; `2023 – 2027`
 > 🍎 **Apple Developer Academy** (Extension) — PUCPR &nbsp;·&nbsp; `2023 – Dec 2024`
 
-## Contribution
-
-[![GitHub activity](https://gitchart.arewa.live/api/chart?username=kausdr&range=all&color=2b7fff)](https://github.com/arewageek/github-contribution-chart)
