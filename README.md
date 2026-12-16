@@ -10,7 +10,6 @@
   <a href="https://www.linkedin.com/in/SEU-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32" /></a>&nbsp;
   <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="32" /></a>&nbsp;
   <a href="https://github.com/kausdr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="32" /></a>&nbsp;
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-6E57E0?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" /></a>
 </p>
 
 <br/>
