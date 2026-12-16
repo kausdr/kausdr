@@ -12,7 +12,7 @@
 
 <br/>
 
-###  &nbsp;Who Am I &nbsp; <img src="https://img.shields.io/badge/🍎_Apple_Developer_Academy-Alumni-FA7343?style=flat-square&labelColor=1b1030" /> <img src="https://img.shields.io/badge/🏆_WWDC_Swift_Student_Challenge-Winner_'23_&_'24-22D3EE?style=flat-square&labelColor=1b1030" /> <img src="https://img.shields.io/badge/B.Sc._Information_Systems-PUCPR-C4B5FD?style=flat-square&labelColor=1b1030" />
+###  &nbsp;Who Am I &nbsp; <img src="https://img.shields.io/badge/🍎_Apple_Developer_Academy-Alumni-F2F2F2?style=flat-square&labelColor=1b1030" /> <img src="https://img.shields.io/badge/🏆_WWDC_Swift_Student_Challenge-Winner_'23_&_'24-F2F2F2?style=flat-square&labelColor=1b1030" /> <img src="https://img.shields.io/badge/B.Sc._Information_Systems-PUCPR-F2F2F2?style=flat-square&labelColor=1b1030" />
 
 <img align="right" width="430" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausdr&layout=donut&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a&langs_count=8" alt="Most Used Languages" />
 
